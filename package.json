@@ -1,0 +1,28 @@
+{
+  "name": "avitoparser-platform",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Multi-platform real-time classifieds monitor on TypeScript, PostgreSQL, Redis (BullMQ), and Zen Browser WebDriver BiDi.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "build:tests": "tsc -p tsconfig.test.json",
+    "typecheck": "tsc -p tsconfig.test.json --noEmit",
+    "test": "npm run build:tests && node --test dist-test/tests/*.test.js",
+    "check": "npm run build && node --env-file-if-exists=.env dist/cli.js check",
+    "start:local": "npm run build && node --env-file-if-exists=.env dist/cli.js local",
+    "start:worker": "npm run build && node --env-file-if-exists=.env dist/cli.js worker",
+    "pack:zip": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/build_portable_zip.ps1"
+  },
+  "dependencies": {
+    "bullmq": "^5.40.0",
+    "ioredis": "^5.6.0",
+    "pg": "^8.14.0",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/pg": "^8.11.0",
+    "typescript": "^5.8.0"
+  }
+}
