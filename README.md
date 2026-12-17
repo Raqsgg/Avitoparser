@@ -79,3 +79,7 @@ npm run build
 npm test
 npm run pack:zip
 ```
+
+## License
+
+GNU AGPLv3, see [LICENSE](LICENSE). Copyright (c) 2026 Raqsgg.

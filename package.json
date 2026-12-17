@@ -2,6 +2,8 @@
   "name": "avitoparser-platform",
   "version": "0.1.0",
   "private": true,
+  "author": "Raqsgg",
+  "license": "AGPL-3.0-or-later",
   "description": "Multi-platform real-time classifieds monitor on TypeScript, PostgreSQL, Redis (BullMQ), and Zen Browser WebDriver BiDi.",
   "type": "module",
   "scripts": {
